@@ -4,6 +4,7 @@
 * 참고 사이트
 - 태블로 : 기업에서 BI 도구로 많이 쓰임
 - https://www.tableau.com/ko-kr 
+- https://www.tableau.com/ko-kr/products/dashboard-starters
 - https://www.tableau.com/ko-kr/resource/dos-and-donts-dashboards#shapes-design
 
 **
