@@ -2,8 +2,7 @@
 * 목표 : 개발자가 아닌 부서에서도 간단하게 이벤트를 추가하고, 성과를 판단할 수 있는 지표 제공받도록 함
 * 사용기술 : Django,
 * 참고 사이트
-***
-(태블로 : 기업에서 BI 도구로 많이 쓰임)
+태블로 : 기업에서 BI 도구로 많이 쓰임
 https://www.tableau.com/ko-kr 
 https://www.tableau.com/ko-kr/resource/dos-and-donts-dashboards#shapes-design
 
